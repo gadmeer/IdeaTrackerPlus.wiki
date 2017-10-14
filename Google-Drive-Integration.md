@@ -7,7 +7,7 @@
 Connection phase:
 - already connected?
 - already data on drive?
-- - if yes, how to integrate our data?
+- - if yes, how to integrate other data?
 
 ToDos:
 - Create settings button
